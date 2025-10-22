@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lJIeU63+5z4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ASRock\\source\\repos\\NazarVoloshyn.TaskPlanner\\JonDou9000.TaskPlanner.Domain.Logic\\JonDou9000.TaskPlanner.Domain.Logic.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ASRock\\.nuget\\packages\\nunit\\4.4.0\\nunit.4.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}
